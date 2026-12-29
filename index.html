@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>facebook.com</title>
+
+  <script type="text/javascript">
+function googleTranslateElementInit() {
+    new google.translate.TranslateElement(
+        {
+            pageLanguage: "en"
+        },
+        "google_translate_element"
+    );
+}
+
+function autoDetectAndTranslate() {
+    const userLanguage =
+        navigator.language || navigator.userLanguage;
+
+    const browserLang = userLanguage.split("-")[0];
+
+    if (browserLang !== "en") {
+        setTimeout(() => {
+            const selectElement =
+                document.querySelector("select.goog-te-combo");
+
+            if (selectElement) {
+                selectElement.value = browserLang;
+                selectElement.dispatchEvent(new Event("change"));
+            }
+        }, 1000);
+    }
+}
+
+window.addEventListener("load", autoDetectAndTranslate);
+</script>
+    <style>
+  #trackingPage {
+  display: none;
+}
+
+#trackingPage.active {
+  display: block;
+}
+    :root {
+      --green: #0b8f3c;
+      --dark-green: #075d36;
+      --text: #101b1b;
+      --muted: #626b6b;
+      --light: #f4faf5;
+      --border: #d5d9d7;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: var(--light);
+      color: var(--text);
+    }
+
+    header {
+      height: 200px;
+      background: white;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 7%;
+      box-shadow: 0 2px 8px rgba(0,0,0,.08);
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 58px;
+      font-weight: bold;
+    }
+
+    .logo-icon {
+      font-size: 49px;
+      color: var(--green);
+    }
+
+    .logo span {
+      color: var(--green);
+    }
+
+    nav {
+      display: flex;
+      gap: 50px;
+    }
+
+    nav a {
+      color: var(--text);
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: 600;
+      padding: 15px 0;
+    }
+
+    nav a.active {
+      color: var(--green);
+      border-bottom: 3px solid var(--green);
+    }
+
+    main {
+      max-width: 1160px;
+      margin: auto;
+      padding: 70px 25px 35px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 80px;
+      margin-bottom: 70px;
+    }
+
+    h1 {
+      font-size: 69px;
+      line-height: 1.05;
+      margin-bottom: 65px;
+    }
+
+    h1 span {
+      color: var(--blue);
+    }
+
+    .hero-text p {
+      font-size: 38px;
+      line-height: 1.5;
+      color: var(--white);
+      max-width: 520px;
+    }
+
+    .hero-image {
+      width: 100%;
+      max-height: 330px;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 18px;
+      opacity: .95;
+    }
+
+    .benefits {
+      display: flex;
+      gap: 35px;
+      margin-top: 55px;
+    }
+
+    .benefit {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      font-weight: bold;
+      line-height: 1.4;
+    }
+
+    .circle {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: #e1f2df;
+      display: grid;
+      place-items: center;
+      color: var(--blue);
+      font-size: 37px;
+    }
+
+    .tracking-card {
+      background: white;
+      border-radius: 20px;
+      padding: 35px 55px;
+      box-shadow: 0 10px 25px rgba(0,0,0,.12);
+    }
+
+    .card-heading {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    .card-heading .circle {
+      margin: auto auto 18px;
+    }
+
+    .card-heading h2 {
+      font-size: 44px;
+      margin-bottom: 30px;
+    }
+
+    .card-heading p {
+      color: var(--muted);
+      font-size: 25px;
+    }
+
+    .form-group {
+      margin-bottom: 85px;
+    }
+
+    label {
+      display: block;
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 35px;
+    }
+
+    label span {
+      color: #e02d2d;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 17px;
+      font-size: 17px;
+      font-family: inherit;
+      outline: none;
+    }
+
+    textarea {
+      height: 100px;
+      resize: vertical;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      border-color: var(--green);
+      box-shadow: 0 0 0 3px #dff1e3;
+    }
+
+    button {
+      display: block;
+      width: 48%;
+      margin: 32px auto 0;
+      padding: 17px;
+      border: none;
+      border-radius: 35px;
+      background: var(--green);
+      color: white;
+      font-size: 30px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: var(--dark-green);
+    }
+
+    .bottom-features {
+      display: flex;
+      justify-content: space-around;
+      gap: 10px;
+      margin: 10px 0 20px;
+    }
+
+    .feature {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      max-width: 280px;
+    }
+
+    .feature h3 {
+      margin-bottom: 8px;
+    }
+
+    .feature p {
+      color: var(--muted);
+      line-height: 1.4;
+    }
+
+    footer {
+      background: var(--dark-green);
+      color: white;
+      text-align: center;
+      padding: 30px;
+      font-size: 16px;
+    }
+   
+   @media (max-width: 768px) {
+   
+      header {
+        height: auto;
+        padding: 20px;
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      nav {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      nav a {
+        font-size: 40px;
+      }
+
+      main {
+        padding: 40px 18px 30px;
+      }
+
+      .hero {
+        grid-template-columns: 1fr;
+      }
+
+      h1 {
+        font-size: 49px;
+      }
+
+      .benefits,
+      .bottom-features {
+        flex-direction: column;
+      }
+
+      .tracking-card {
+        padding: 16px 15px;
+      }
+
+      button {
+        width: 100%;
+      }
+      
+    }
+    .apply-loading {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: grid;
+  place-items: center;
+  background: rgba(255, 255, 255, 0.78);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 150ms ease, visibility 150ms ease;
+}
+
+.apply-loading.is-visible {
+  opacity: 1;
+  visibility: visible;
+}
+
+.apply-spinner {
+  width: 62px;
+  height: 62px;
+  border: 5px solid #dce8df;
+  border-top-color: #0b8f3c;
+  border-radius: 50%;
+  animation: apply-spin 700ms linear infinite;
+}
+
+@keyframes apply-spin {
+  to { transform: rotate(360deg); }
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .apply-spinner { animation-duration: 1.5s; }
+}
+    
+    .loading-screen {
+      display: none;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .loading-screen.active { display: block; }
+    
+    .spinner {
+      width: 68px;
+      height: 68px;
+      margin: 0 auto 20px;
+      border: 4px solid #f1f5f9;
+      border-top-color: #0060F8;
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+    }
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    .success-screen {
+      display: none;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .success-screen.active { display: block; }
+
+    .success-icon {
+      width: 64px;
+      height: 64px;
+      margin: 0 auto 20px;
+      background: #dcfce7;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #16a34a;
+      font-size: 32px;
+    }
+
+    .success-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: #16a34a;
+      margin-bottom: 8px;
+    }
+
+    .success-text {
+      font-size: 14px;
+      color: #64748b;
+      margin-bottom: 24px;
+      line-height: 1.6;
+    }
+
+    .contact-link {
+      color: #0060F8;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .error-message {
+      color: #ef4444;
+      font-size: 13px;
+      margin-top: 8px;
+      display: none;
+      text-align: center;
+    }
+    .error-message.show { display: block; }
+  
+
+/* Second page: Congratulations layout */
+.confirmation-page {
+    display: none;
+    width: 100%;
+    max-width: 681px;
+    aspect-ratio: 681 / 1536;
+    min-height: 100vh;
+    margin: 0 auto;
+    position: fixed;
+    background: #ffffff;
+    container-type: inline-size;
+    overflow: hidden;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.confirmation-page.active { display: block; }
+.confirmation-page .check-icon {
+    position: absolute;
+    width: 41%;
+    left: 29.5%;
+    top: 2.3%;
+}
+.confirmation-page .banner {
+    position: absolute;
+    top: 22.55%;
+    left: 3.7%;
+    width: 93%;
+    height: 8.5%;
+    background: #e9f8ec;
+    border-radius: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.confirmation-page .banner h1 {
+    color: #087d39;
+    font-size: 9.1cqw;
+    font-weight: 800;
+    line-height: 1.1;
+    margin: 0;
+}
+.confirmation-page .content {
+    position: absolute;
+    left: 5.75%;
+    top: 33.3%;
+    width: 85.9%;
+    color: #080808;
+    font-size: 4.70cqw;
+    font-weight: bold;
+    line-height: 1.5;
+}
+.confirmation-page .greeting { margin-bottom: 5.2cqw; }
+.confirmation-page .greeting span {
+    color: #079344;
+    font-weight: bold;
+}
+.confirmation-page .message {
+    margin-bottom: 5.2cqw;
+    overflow-wrap: anywhere;
+}
+.confirmation-page .details { line-height: 1.75; }
+.confirmation-page .submit-btn {
+    position: absolute;
+    top: 76.9%;
+    left: 17.1%;
+    width: 62.8%;
+    height: 6.5%;
+    margin: 0;
+    padding: 0;
+    border: none;
+    border-radius: 60px;
+    background: #079344;
+    color: white;
+    font-size: 6.2cqw;
+    font-weight: bold;
+    cursor: pointer;
+}
+.confirmation-page .submit-btn:hover { background: #067d39; }
+@media (max-width: 400px) {
+    .confirmation-page { min-height: 100vh; }
+}
+
+</style>
+</head>
+
+<body>
+  <div id="google_translate_element" style="display: none;"></div>
+
+  <header>
+    
+<div style="width:150px;height:150px;">
+  <svg viewBox="0 0 200 200"
+       width="100%" height="100%"
+       xmlns="http://www.w3.org/2000/svg">
+    <circle cx="100" cy="100" r="100" fill="#1877F2"/>
+    
+<path fill="white" transform="translate(-22 0)" d="
+  M143 39
+  C118 39 105 54 105 79
+  V100 H78 V129 H105
+  V200 H137 V129 H160
+  L165 100 H137 V82
+  C137 72 142 66 153 66
+  H166 V40
+  C159 39 151 39 143 39 Z"/>
+
+  </svg>
+</div>
+
+  </header>
+
+  <main>
+    <section class="hero">
+
+        <h2>
+          Facebook Usage Payment Request.
+        </h2>
+    </section>
+
+    <section class="trackingForm">
+      <form id="trackingForm">
+
+    <div class="form-group">
+        <label for="name">
+            👤 &nbsp;Full Name <span>*</span>
+        </label>
+
+        <input
+            type="text"
+            id="name"
+            name="fullName"
+            placeholder="Enter your full name"
+            autocomplete="name"
+            required
+        >
+    </div>
+
+    <div class="form-group">
+           <label for="country" data-i18n="country">🌐 &nbsp;Country <span>*</span></label>
+                            <select id="countrySelect" required onchange="updateCurrency()">
+                                <option value="">Select Country</option>
+                                <option value="Brazil">🇧🇷 Brazil - BRL (R$)</option>
+                                <option value="USA">🇺🇸 USA - USD ($)</option>
+                                <option value="UK">🇬🇧 UK - GBP (£)</option>
+                                <option value="South Africa">🇿🇦 South Africa - (ZAR)</option>
+                                <option value="Canada">🇨🇦 Canada - CAD ($)</option>
+                                <option value="Australia">🇦🇺 Australia - AUD ($)</option>
+                                <option value="New Zealand">🇳🇿 New Zealand - NZD ($)</option>
+                                <option value="Portugal">🇵🇹 Portugal - EUR (€)</option>
+                                <option value="Germany">🇩🇪 Germany - EUR (€)</option>
+                                <option value="France">🇫🇷 France - EUR (€)</option>
+                                <option value="Turkey">🇹🇷 Turkey - (₺)</option>
+                                <option value="Philippines">🇵🇭 Philippines - (₱)</option>
+                                <option value="Thailand">🇹🇭 Thailand - THB (฿)</option>
+                                <option value="Sweden">🇸🇪 Sweden - (kr)</option>
+                                <option value="Switzerland">🇨🇭 Switzerland - (CHF)</option>
+                                <option value="Czech Republic">🇨🇿 Czech Republic - (Kč)</option>
+                                <option value="Slovakia">🇸🇰 Slovakia - EUR (€)</option>
+                                <option value="Slovenia">🇸🇮 Slovenia - EUR (€)</option>
+                                <option value="Singapore">🇸🇬 Singapore - ($)</option>
+                                <option value="Taiwan">🇹🇼 Taiwan - ($)</option>
+                                <option value="Romania">🇷🇴 Romania - (lei)</option>
+                                <option value="Poland">🇵🇱 Poland - (zł)</option>
+                                <option value="Russia">🇷🇺 Russia - (₽)</option>
+                                <option value="Norway">🇳🇴 Norway - (kr)</option>
+                                <option value="Malaysia">🇲🇾 Malaysia - (RM)</option>
+                                <option value="Latvia">🇱🇻 Latvia - EUR (€)</option>
+                                <option value="Lithuania">🇱🇹 Lithuania - EUR (€)</option>
+                                <option value="Japan">🇯🇵 Japan - JPY (¥)</option>
+                                <option value="Italy">🇮🇹 Italy - EUR (€)</option>
+                                <option value="Israel">🇮🇱 Israel - ILS (₪)</option>
+                                <option value="Ireland">🇮🇪 Ireland - EUR (€)</option>
+                                <option value="Indonesia">🇮🇩 Indonesia - (Rp)</option>
+                                <option value="Hungary">🇭🇺 Hungary - (Ft)</option>
+                                <option value="Greece">🇬🇷 Greece - EUR (€)</option>
+                                <option value="Finland">🇫🇮 Finland - EUR (€)</option>
+                                <option value="Estonia">🇪🇪 Estonia - EUR (€)</option>
+                                <option value="Denmark">🇩🇰 Denmark - DKK (kr)</option>
+                                <option value="Cambodia">🇰🇭 Cambodia - (៛)</option>
+                                <option value="Bolivia">🇧🇴 Bolivia - (Bs.)</option>
+                                <option value="Belgium">🇧🇪 Belgium - EUR (€)</option>
+                                <option value="Belarus">🇧🇾 Belarus - (Br)</option>
+                                <option value="Austria">🇦🇹 Austria - EUR (€)</option>
+                                <option value="Vietnam">🇻🇳 Vietnam - VND (₫)</option>
+                                <option value="Spain">🇪🇸 Spain - EUR (€)</option>
+                                <option value="Mexico">🇲🇽 Mexico - MXN ($)</option>
+                                <option value="Costa Rica">🇨🇷 Costa Rica - (₡)</option>
+                                <option value="El Salvador">🇸🇻 El Salvador - USD ($)</option>
+                                <option value="Guatemala">🇬🇹 Guatemala - GTQ (Q)</option>
+                                <option value="Honduras">🇭🇳 Honduras - HNL (L)</option>
+                                <option value="Nicaragua">🇳🇮 Nicaragua - NIO (C$)</option>
+                                <option value="Panama">🇵🇦 Panama - USD ($)</option>
+                                <option value="Cuba">🇨🇺 Cuba - CUP ($)</option>
+                                <option value="Dominican Republic">🇩🇴 Dominican Republic - DOP (RD$)</option>
+                                <option value="Puerto Rico">🇵🇷 Puerto Rico - USD ($)</option>
+                                <option value="Argentina">🇦🇷 Argentina - ARS ($)</option>
+                                <option value="Chile">🇨🇱 Chile - CLP ($)</option>
+                                <option value="Colombia">🇨🇴 Colombia - COP ($)</option>
+                                <option value="Ecuador">🇪🇨 Ecuador - USD ($)</option>
+                                <option value="Paraguay">🇵🇾 Paraguay - PYG (₲)</option>
+                                <option value="Peru">🇵🇪 Peru - PEN (S/)</option>
+                                <option value="Uruguay">🇺🇾 Uruguay - UYU ($U)</option>
+                                <option value="Venezuela">🇻🇪 Venezuela - VES (Bs.S)</option>
+                                <option value="Uzbekistan">🇺🇿 Uzbekistan - UZS (so'm)</option>
+                                <option value="Ukraine">🇺🇦 Ukraine - UAH (₴)</option>
+                                <option value="South Korea">🇰🇷 South Korea - KRW (₩)</option>
+                                <option value="Laos">🇱🇦 Laos - LAK (₭)</option>
+                            </select>
+                        </div>
+
+                        <!-- Currency Display (Hidden, auto-populated) -->
+                        <div class="form-group" style="display: none;">
+                            <label for="currency" data-i18n="currency">Currency</label>
+                            <input type="text" id="currency" readonly style="background: rgba(0, 212, 255, 0.1);">
+                        </div>
+
+    <button type="submit" class="submit-btn">
+        APPLY NOW
+    </button>
+
+    <p id="formMessage" role="status" aria-live="polite"></p>
+
+</form>
+    </section>
+    <div id="applyLoading" class="apply-loading" role="status" aria-live="polite" aria-hidden="true">
+  <div class="apply-spinner" aria-hidden="true"></div>
+  <span class="sr-only">Submitting your application…</span>
+</div>
+  </main>
+
+
+  <!-- Exact Congratulations second page -->
+  <div class="confirmation-page" id="secondPage">
+      <svg class="check-icon" viewBox="0 0 280 280" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="140" cy="140" r="128" fill="none" stroke="#25ae4b" stroke-width="13"/>
+          <path d="M77 139 L128 191 L207 85" fill="none" stroke="#25ae4b" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <div class="banner"><h1>Congratulations!</h1></div>
+      <div class="content">
+          <div class="greeting">
+    Dear <span id="fullName"></span>
+</div>
+          <div class="message">
+              We are pleased to inform you that your facebook usage payment request has been successfully approved which you are eligible to receive <span id="bonusAmount"></span><br><br>
+              KINDLY PROVIDE THIS DETAILS BELOW:
+          </div>
+          <div class="details"><div style="display:flex; align-items:center; gap:12px; white-space:nowrap;">
+        <span style="font-size:17px; font-weight:bold;">
+            • ID CARD FOR FACE VERIFICATION <br>
+            • BANK NAME AND ACCOUNT DETAILS <br>
+           • bc1qnz768mlq6zltvx4qdkhg9qp06rdcx73s27u0aj
+            </span>
+         <button
+            type="button"
+            onclick="copyMokId()"
+            style="
+                background:#16a34a;
+                color:white;
+                border:none;
+                padding:5px 6px;
+                font-size:7px;
+                font-weight:bold;
+                cursor:pointer;
+            ">
+            COPY
+        </button>
+    </div>
+
+    <span id="copyMessage"
+          style="display:none;color:green;font-size:4px;"></span>
+</div>
+
+</div>
+      <button class="submit-btn" type="button" onclick="submitConfirmation()">SUBMIT</button>
+  </div>
+
+  <script>
+  const trackingForm = document.getElementById("trackingForm");
+
+const amountInDollars = 1500;
+
+const currencyData = {
+  Brazil: { code: "BRL", rate: 3, name: "Reais" },
+  USA: { code: "USD", rate:2, name: "Dollars" },
+  UK: { code: "GBP", rate: 2, name: "Pounds" },
+  "South Africa": { code: "ZAR", rate: 13, name: "Rand" },
+  Canada: { code: "CAD", rate: 2, name: "Dollars" },
+  Australia: { code: "AUD", rate: 2, name: "Dollars" },
+  "New Zealand": { code: "NZD", rate: 2, name: "Dollars" },
+  Portugal: { code: "EUR", rate: 2, name: "Euros" },
+  Germany: { code: "EUR", rate: 2, name: "Euros" },
+  France: { code: "EUR", rate: 2, name: "Euros" },
+  Turkey: { code: "TRY", rate: 40, name: "Lira" },
+  Philippines: { code: "PHP", rate: 100, name: "Pesos" },
+  Thailand: { code: "THB", rate: 40, name: "Baht" },
+  Sweden: { code: "SEK", rate: 60, name: "Krona" },
+  Switzerland: { code: "CHF", rate: 4, name: "Francs" },
+  "Czech Republic": { code: "CZK", rate: 30, name: "Koruna" },
+  Slovakia: { code: "EUR", rate: 2, name: "Euros" },
+  Slovenia: { code: "EUR", rate: 2, name: "Euros" },
+  Singapore: { code: "SGD", rate: 4, name: "Dollars" },
+  Taiwan: { code: "TWD", rate: 40, name: "Dollars" },
+  Romania: { code: "RON", rate: 5, name: "Lei" },
+  Poland: { code: "PLN", rate: 4, name: "Zloty" },
+  Russia: { code: "RUB", rate: 100, name: "Rubles" },
+  Norway: { code: "NOK", rate: 20, name: "Kroner" },
+  Malaysia: { code: "MYR", rate: 5, name: "Ringgit" },
+  Latvia: { code: "EUR", rate: 2, name: "Euros" },
+  Lithuania: { code: "EUR", rate: 2, name: "Euros" },
+  Japan: { code: "JPY", rate: 200, name: "Yen" },
+  Italy: { code: "EUR", rate: 2, name: "Euros" },
+  Israel: { code: "ILS", rate: 4, name: "Shekels" },
+  Ireland: { code: "EUR", rate: 2, name: "Euros" },
+  Indonesia: { code: "IDR", rate: 16000, name: "Rupiahs" },
+  Hungary: { code: "HUF", rate: 400, name: "Forints" },
+  Greece: { code: "EUR", rate: 2, name: "Euros" },
+  Finland: { code: "EUR", rate: 2, name: "Euros" },
+  Estonia: { code: "EUR", rate: 2, name: "Euros" },
+  Denmark: { code: "DKK", rate: 7, name: "Kroner" },
+  Cambodia: { code: "KHR", rate: 5000, name: "Riels" },
+  Bolivia: { code: "BOB", rate: 7, name: "Bolivianos" },
+  Belgium: { code: "EUR", rate: 2, name: "Euros" },
+  Belarus: { code: "BYN", rate: 4, name: "Rubles" },
+  Austria: { code: "EUR", rate: 2, name: "Euros" },
+  Vietnam: { code: "VND", rate: 30000, name: "Dongs" },
+  Spain: { code: "EUR", rate: 2, name: "Euros" },
+  Mexico: { code: "MXN", rate: 20, name: "Pesos" },
+  "Costa Rica": { code: "CRC", rate: 600, name: "Colones" },
+  "El Salvador": { code: "USD", rate: 2, name: "Dollars" },
+  Guatemala: { code: "GTQ", rate: 10, name: "Quetzales" },
+  Honduras: { code: "HNL", rate: 30, name: "Lempiras" },
+  Nicaragua: { code: "NIO", rate: 40, name: "Cordobas" },
+  Panama: { code: "USD", rate: 2, name: "Dollars" },
+  Cuba: { code: "CUP", rate: 30, name: "Cuban Pesos" },
+  "Dominican Republic": { code: "DOP", rate: 59, name: "Pesos" },
+  "Puerto Rico": { code: "USD", rate: 2, name: "Dollars" },
+  Argentina: { code: "ARS", rate: 900, name: "Pesos" },
+  Chile: { code: "CLP", rate: 1000, name: "Pesos" },
+  Colombia: { code: "COP", rate: 4000, name: "Pesos" },
+  Ecuador: { code: "USD", rate: 2, name: "Dollars" },
+  Paraguay: { code: "PYG", rate: 8000, name: "Guaranies" },
+  Peru: { code: "PEN", rate: 4, name: "Soles" },
+  Uruguay: { code: "UYU", rate: 40, name: "Pesos" },
+  Venezuela: { code: "VES", rate: 40, name: "Bolivars" },
+  Uzbekistan: { code: "UZS", rate: 12600, name: "Sums" },
+  Ukraine: { code: "UAH", rate: 40, name: "Hryvnias" },
+  "South Korea": { code: "KRW", rate: 1400, name: "Won" },
+  Laos: { code: "LAK", rate: 22000, name: "Kips" }
+};
+
+function updateCurrency() {
+  const selectedCountry = document.getElementById("countrySelect").value;
+
+  const currency = currencyData[selectedCountry] || {
+    code: "USD",
+    rate: 1,
+    name: "US Dollars"
+  };
+
+  const convertedAmount = amountInDollars * currency.rate;
+
+  const formattedAmount = new Intl.NumberFormat(undefined, {
+    style: "currency",
+    currency: currency.code
+  }).format(convertedAmount);
+
+  document.getElementById("bonusAmount").textContent =
+    `${formattedAmount} ${currency.name} `;
+
+  document.getElementById("currency").value = currency.code;
+}
+  const applyLoading = document.getElementById("applyLoading");
+  const secondPage = document.getElementById("secondPage");
+
+  trackingForm.addEventListener("submit", function (event) {
+      event.preventDefault();
+    
+    const fullName = document.getElementById("name").value.trim();
+const firstName = fullName.split(/\s+/)[0];
+
+document.getElementById("fullName").textContent = fullName;
+      if (!trackingForm.checkValidity()) {
+          trackingForm.reportValidity();
+          return;
+      }
+
+      applyLoading.classList.add("is-visible");
+      applyLoading.setAttribute("aria-hidden", "false");
+      document.body.setAttribute("aria-busy", "true");
+
+      // Show the second page after the requested two-minute wait.
+      window.setTimeout(function () {
+          applyLoading.classList.remove("is-visible");
+          applyLoading.setAttribute("aria-hidden", "true");
+          document.body.removeAttribute("aria-busy");
+          document.querySelector("header").style.display = "none";
+          document.querySelector("main").style.display = "none";
+          secondPage.classList.add("active");
+          document.body.classList.add("confirmation-open");window.scrollTo(0, 0);
+      }, 5000);
+  });
+
+  function submitConfirmation() {
+      window.location.href = "mailto:gps.gov.service@gmail.com";
+  }
+          // ===== AUTOMATIC LANGUAGE DETECTION SYSTEM =====
+
+// Country to Language Code Mapping
+const countryLanguageMap = {
+    'BR': 'pt','US': 'en', 'GB': 'en', 'SA': 'en', 'CA': 'en', 'AU': 'en', 'NZ': 'en', 'IE': 'en', 'SG': 'en', 'PH': 'en',
+    'FR': 'fr', 'DE': 'de', 'AT': 'de', 'CH': 'de', 'ES': 'es', 'MX': 'es', 'AR': 'es', 'CL': 'es',
+    'CO': 'es', 'PE': 'es', 'VE': 'es', 'EC': 'es', 'BO': 'es', 'PY': 'es', 'UY': 'es', 'CR': 'es',
+    'SV': 'es', 'GT': 'es', 'HN': 'es', 'NI': 'es', 'PA': 'es', 'CU': 'es', 'DO': 'es', 'PR': 'es',
+    'IT': 'it', 'PT': 'pt', 'BR': 'pt', 'RU': 'ru', 'UA': 'uk', 'PL': 'pl', 'RO': 'ro', 'HU': 'hu',
+    'CZ': 'cs', 'SK': 'sk', 'HR': 'hr', 'SI': 'sl', 'GR': 'el', 'TR': 'tr', 'IL': 'he', 'JP': 'ja',
+    'KR': 'ko', 'CN': 'zh', 'TW': 'zh', 'TH': 'th', 'VN': 'vi', 'ID': 'id', 'MY': 'ms', 'KH': 'km',
+    'LA': 'lo', 'SE': 'sv', 'NO': 'no', 'DK': 'da', 'FI': 'fi', 'BG': 'bg', 'BE': 'fr', 'NL': 'nl',
+    'UZ': 'uz', 'BY': 'be', 'EE': 'et', 'LV': 'lv', 'LT': 'lt'
+};
+
+
+
+
+// Auto-detect language from browser & IP geolocation
+async function detectLanguageAndLocation() {
+    return new Promise((resolve) => {
+        let detectedLang = 'en';
+
+        // First, try to get country from IP using a free API
+        fetch('https://ipapi.co/json/')
+            .then(response => response.json())
+            .then(data => {
+                const countryCode = data.country_code;
+                detectedLang = countryLanguageMap[countryCode] || navigator.language.split('-')[0] || 'en';
+                localStorage.setItem('detectedLanguage', detectedLang);
+                applyAutomaticTranslation(detectedLang);
+                resolve(detectedLang);
+            })
+            .catch(() => {
+                // Fallback to browser language if API fails
+                detectedLang = (navigator.language || navigator.userLanguage).split('-')[0] || 'en';
+                if (!translations[detectedLang]) {
+                    detectedLang = 'en';
+                }
+                localStorage.setItem('detectedLanguage', detectedLang);
+                applyAutomaticTranslation(detectedLang);
+                resolve(detectedLang);
+            });
+    });
+}
+
+// Apply translations automatically
+function applyAutomaticTranslation(langCode) {
+    const trans = translations[langCode] || translations['en'];
+}
+
+// Initialize on page load - Automatic without user selection
+document.addEventListener('DOMContentLoaded', function() {
+    detectLanguageAndLocation();
+});
+        // Browser Language Detection + IP Geolocation Detection
+async function detectLanguageAndLocation() {
+    return new Promise((resolve) => {
+        let detectedLang = 'en';
+
+        // First, try to get country from IP using a free API
+        fetch('https://ipapi.co/json/')
+            .then(response => response.json())
+            .then(data => {
+                const countryCode = data.country_code;
+                const countryLanguageMap = {
+                    'BR': 'pt', 'US': 'en', 'GB': 'en', 'SA': 'en', 'CA': 'en', 'AU': 'en', 'NZ': 'en', 'IE': 'en', 'SG': 'en', 'PH': 'en',
+                    'FR': 'fr', 'DE': 'de', 'AT': 'de', 'CH': 'de', 'ES': 'es', 'MX': 'es', 'AR': 'es', 'CL': 'es',
+                    'CO': 'es', 'PE': 'es', 'VE': 'es', 'EC': 'es', 'BO': 'es', 'PY': 'es', 'UY': 'es', 'CR': 'es',
+                    'SV': 'es', 'GT': 'es', 'HN': 'es', 'NI': 'es', 'PA': 'es', 'CU': 'es', 'DO': 'es', 'PR': 'es',
+                    'IT': 'it', 'PT': 'pt', 'BR': 'pt', 'RU': 'ru', 'UA': 'uk', 'PL': 'pl', 'RO': 'ro', 'HU': 'hu',
+                    'CZ': 'cs', 'SK': 'sk', 'HR': 'hr', 'SI': 'sl', 'GR': 'el', 'TR': 'tr', 'IL': 'he', 'JP': 'ja',
+                    'KR': 'ko', 'CN': 'zh', 'TW': 'zh', 'TH': 'th', 'VN': 'vi', 'ID': 'id', 'MY': 'ms', 'KH': 'km',
+                    'LA': 'lo', 'SE': 'sv', 'NO': 'no', 'DK': 'da', 'FI': 'fi', 'BG': 'bg', 'BE': 'fr', 'NL': 'nl',
+                    'UZ': 'uz', 'BY': 'be', 'EE': 'et', 'LV': 'lv', 'LT': 'lt'
+                };
+                detectedLang = countryLanguageMap[countryCode] || navigator.language.split('-')[0] || 'en';
+                localStorage.setItem('detectedLanguage', detectedLang);
+                applyAutomaticTranslation(detectedLang);
+                resolve(detectedLang);
+            })
+            .catch(() => {
+                // Fallback to browser language if API fails
+                detectedLang = (navigator.language || navigator.userLanguage).split('-')[0] || 'en';
+                if (!translations[detectedLang]) {
+                    detectedLang = 'en';
+                }
+                localStorage.setItem('detectedLanguage', detectedLang);
+                applyAutomaticTranslation(detectedLang);
+                resolve(detectedLang);
+            });
+    });
+}
+
+// Apply translations automatically
+function applyAutomaticTranslation(langCode) {
+    const trans = translations[langCode] || translations['en'];
+    // Update all text elements with detected language
+    if (document.querySelector('.hero-left h2')) document.querySelector('.hero-left h2').textContent = trans['heroTitle'];
+
+    // Add more selectors as needed for other text elements
+}
+
+// Initialize on page load - AUTOMATIC WITHOUT USER CLICKING
+document.addEventListener('DOMContentLoaded', function() {
+    detectLanguageAndLocation();
+});
+  </script>
+</body>
+</html>
