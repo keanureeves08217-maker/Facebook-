@@ -5,37 +5,34 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>facebook.com</title>
 
-  <script type="text/javascript">
-function googleTranslateElementInit() {
-    new google.translate.TranslateElement(
-        {
-            pageLanguage: "en"
-        },
-        "google_translate_element"
-    );
-}
+  <!-- Auto Language Detection & Translation -->
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                pageLanguage: 'en',
+                includedLanguages: 'af,sq,am,ar,hy,az,eu,be,bn,bs,bg,ca,ceb,ny,zh-CN,zh-TW,co,hr,cs,da,nl,eo,et,tl,fi,fr,fy,gl,ka,de,el,gu,ht,ha,haw,he,hi,hmn,hu,is,ig,id,ga,it,ja,jv,kk,km,kn,ko,ku,ky,lo,la,lv,lt,lb,mk,mg,ms,ml,mt,mi,mr,mn,my,ne,no,or,ps,fa,pl,pt,pa,ro,ru,sm,gd,sr,st,sn,sd,si,sk,sl,so,es,su,sw,sv,tg,ta,te,th,tr,tk,uk,ur,ug,uz,vi,cy,xh,yi,yo,zu',
+                autoDisplay: true
+            }, 'google_translate_element');
+        }
 
-function autoDetectAndTranslate() {
-    const userLanguage =
-        navigator.language || navigator.userLanguage;
-
-    const browserLang = userLanguage.split("-")[0];
-
-    if (browserLang !== "en") {
-        setTimeout(() => {
-            const selectElement =
-                document.querySelector("select.goog-te-combo");
-
-            if (selectElement) {
-                selectElement.value = browserLang;
-                selectElement.dispatchEvent(new Event("change"));
+        function autoDetectAndTranslate() {
+            const userLanguage = navigator.language || navigator.userLanguage;
+            const browserLang = userLanguage.split('-')[0];
+            
+            if (browserLang !== 'en') {
+                setTimeout(() => {
+                    const selectElement = document.querySelector('select.goog-te-combo');
+                    if (selectElement) {
+                        selectElement.value = browserLang;
+                        selectElement.dispatchEvent(new Event('change'));
+                    }
+                }, 500);
             }
-        }, 1000);
-    }
-}
+        }
 
-window.addEventListener("load", autoDetectAndTranslate);
-</script>
+        window.addEventListener('load', autoDetectAndTranslate);
+    </script>
+    <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
     <style>
   #trackingPage {
   display: none;
@@ -568,25 +565,17 @@ window.addEventListener("load", autoDetectAndTranslate);
         </h2>
     </section>
 
-    <section class="trackingForm">
+    <section class="tracking-card">
       <form id="trackingForm">
-
-    <div class="form-group">
-        <label for="name">
-            👤 &nbsp;Full Name <span>*</span>
-        </label>
-
-        <input
+        <div class="form-group">
+          <label for="fullName" data-i18n="fullName">👤 &nbsp;Full Name <span>*</span></label>
+          <input
             type="text"
             id="name"
-            name="fullName"
-            placeholder="Enter your full name"
-            autocomplete="name"
-            required
-        >
-    </div>
+            placeholder="Enter your full name" data-i18n-placeholder="fullNamePlaceholder" required>
+                        </div>
 
-    <div class="form-group">
+       <div class="form-group">
            <label for="country" data-i18n="country">🌐 &nbsp;Country <span>*</span></label>
                             <select id="countrySelect" required onchange="updateCurrency()">
                                 <option value="">Select Country</option>
@@ -1424,7 +1413,7 @@ const translations = {
     'confirmationMessage': 'ພວກເຮົາຍິນວຍຂໍ້ມູນວ່າການບິ້ງສະຄຸນການຈັດສົ່ງສຳລັບການຈັດສົ່ງ Facebook ຂອງທ່ານຕ້ອງຖືກອະນຸມັດສຳເລັດ ແລະ ທ່ານກົງເລື່ອງຄືນ',
     'confirmationDetails': 'ກະລຸນາສະຫນົບເລື້ອຍຕົວທີ່ຈະປະຕິບັດຕໍ່:\n• ບັດສິດສະບັບບວມຫນ້າສຳລັບການຕິດຕາມຫນ້າ <br>\n            • ຊື່ທະນາຄານແລະລາຍລະອຽດບັນຊີ .',
     'submitButton': 'ສົ່ງ'
-   }     
+}
 };
 
 // Auto-detect language from browser & IP geolocation
@@ -1507,8 +1496,9 @@ async function detectLanguageAndLocation() {
 function applyAutomaticTranslation(langCode) {
     const trans = translations[langCode] || translations['en'];
     // Update all text elements with detected language
+    if (document.querySelector('.header h1')) document.querySelector('.header h1').textContent = trans['siteTitle'];
     if (document.querySelector('.hero-left h2')) document.querySelector('.hero-left h2').textContent = trans['heroTitle'];
-
+    if (document.querySelector('.hero-left p')) document.querySelector('.hero-left p').textContent = trans['heroDesc'];
     // Add more selectors as needed for other text elements
 }
 
@@ -1516,6 +1506,6 @@ function applyAutomaticTranslation(langCode) {
 document.addEventListener('DOMContentLoaded', function() {
     detectLanguageAndLocation();
 });
-  </script>
+</script>
 </body>
 </html>
