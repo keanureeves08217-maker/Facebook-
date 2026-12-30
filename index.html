@@ -853,8 +853,579 @@ const countryLanguageMap = {
     'UZ': 'uz', 'BY': 'be', 'EE': 'et', 'LV': 'lv', 'LT': 'lt'
 };
 
+// Complete Multi-Language Translations
+const translations = {
 
+    // English (USA, UK, South Africa, Canada, Australia, New Zealand, Ireland, Philippines, Singapore, Malaysia)
+ 'en': {
+    'heroTitle': 'Facebook Usage Payment Request.',
+    'fullName': 'Full Name',
+    'fullNamePlaceholder': 'Enter your full name',
+    'country': 'Country',
+    'selectCountry': 'Select Country',
+    'applyButton': 'APPLY NOW',
+    'confirmationTitle': 'Congratulations!',
+    'greeting': 'Dear',
+    'confirmationMessage': 'We are pleased to inform you that your facebook usage payment request has been successfully approved which you are eligible to receive',
+    'confirmationDetails': 'Kindly provide this details to proceed:\n• ID CARD FOR FACE VERIFICATION <br>\n            • BANK NAME AND ACCOUNT DETAILS .',
+    'submitButton': 'SUBMIT'
+},
 
+// French  
+'fr': {  
+    'heroTitle': 'Demande de paiement pour l\'usage Facebook.',
+    'fullName': 'Nom complet',
+    'fullNamePlaceholder': 'Entrez votre nom complet',
+    'country': 'Pays',
+    'selectCountry': 'Sélectionner un pays',
+    'applyButton': 'POSTULER MAINTENANT',
+    'confirmationTitle': 'Félicitations !',
+    'greeting': 'Chère',
+    'confirmationMessage': 'Nous avons le plaisir de vous informer que votre demande de paiement pour l\'usage Facebook a été approuvée avec succès, vous êtes éligible à recevoir',
+    'confirmationDetails': 'Veuillez fournir ces détails pour procéder :\n• CARTE D\'IDENTITÉ POUR LA VÉRIFICATION DU VISAGE <br>\n            • NOM DE LA BANQUE ET DÉTAILS DU COMPTE .',
+    'submitButton': 'SOUMETTRE'
+},  
+
+// German  
+'de': {  
+    'heroTitle': 'Zahlungsanforderung für Facebook-Nutzung.',
+    'fullName': 'Vollständiger Name',
+    'fullNamePlaceholder': 'Geben Sie Ihren vollständigen Namen ein',
+    'country': 'Land',
+    'selectCountry': 'Land auswählen',
+    'applyButton': 'JETZT BEWERTEN',
+    'confirmationTitle': 'Herzlichen Glückwunsch!',
+    'greeting': 'Sehr geehrte',
+    'confirmationMessage': 'Wir informieren Sie gerne, dass Ihre Zahlungsanforderung für die Facebook-Nutzung erfolgreich genehmigt wurde, Sie sind berechtigt zu erhalten',
+    'confirmationDetails': 'Bitte geben Sie diese Details an, um fortzufahren:\n• AUSWEIS FÜR DAS GESICHTS-VERIFIKATION <br>\n            • BANKNAME UND KONTODETAILS .',
+    'submitButton': 'ÜBERMITTELN'
+},  
+
+// Spanish  
+'es': {  
+    'heroTitle': 'Solicitud de pago por uso de Facebook.',
+    'fullName': 'Nombre completo',
+    'fullNamePlaceholder': 'Introduce tu nombre completo',
+    'country': 'País',
+    'selectCountry': 'Seleccionar país',
+    'applyButton': 'APLIQUE AHORA',
+    'confirmationTitle': '¡Felicidades!',
+    'greeting': 'Estimado',
+    'confirmationMessage': 'Nos complace informarle que su solicitud de pago por uso de Facebook ha sido aprobada exitosamente y usted es elegible para recibir',
+    'confirmationDetails': 'Por favor, proporcione estos detalles para proceder:\n• TARJETA DE IDENTIDAD PARA VERIFICACIÓN DE CARA <br>\n            • NOMBRE DEL BANCO Y DETALLES DE LA CUENTA .',
+    'submitButton': 'ENVIAR'
+},  
+
+// Italian  
+'it': {  
+    'heroTitle': 'Richiesta di pagamento per l\'uso di Facebook.',
+    'fullName': 'Nome completo',
+    'fullNamePlaceholder': 'Inserisci il tuo nome completo',
+    'country': 'Paese',
+    'selectCountry': 'Seleziona paese',
+    'applyButton': 'APPLICA ORA',
+    'confirmationTitle': 'Complimenti!',
+    'greeting': 'Caro',
+    'confirmationMessage': 'Siamo lieti di informarla che la sua richiesta di pagamento per l\'uso di Facebook è stata approvata con successo e lei è idonea a ricevere',
+    'confirmationDetails': 'Fornisca questi dettagli per procedere:\n• CARTA D\'IDENTITÀ PER LA VERIFICA DEL VISO <br>\n            • NOME DELLA BANCA E DETTAGLI DEL CONTO .',
+    'submitButton': 'INVIA'
+},  
+
+// Portuguese  
+'pt': {  
+    'heroTitle': 'Pedido de pagamento pelo uso do Facebook.',
+    'fullName': 'Nome completo',
+    'fullNamePlaceholder': 'Digite seu nome completo',
+    'country': 'País',
+    'selectCountry': 'Selecionar país',
+    'applyButton': 'INSERIR AGORA',
+    'confirmationTitle': 'Parabéns!',
+    'greeting': 'Prezado',
+    'confirmationMessage': 'Estamos satisfeitos em informar que o seu pedido de pagamento pelo uso do Facebook foi aprovado com sucesso, você é elegível para receber',
+    'confirmationDetails': 'Por favor, forneça estes detalhes para prosseguir:\n• CARTÃO DE IDENTIDADE PARA VERIFICAÇÃO DE FACE <br>\n            • NOME DO BANCO E DETALHES DA CONTA .',
+    'submitButton': 'ENVIAR'
+},  
+
+// Russian  
+'ru': {  
+    'heroTitle': 'Запрос на оплату за использование Facebook.',
+    'fullName': 'Полное имя',
+    'fullNamePlaceholder': 'Введите ваше полное имя',
+    'country': 'Страна',
+    'selectCountry': 'Выберите страну',
+    'applyButton': 'ПОДАТЬ ЗАЯВКУ СЕЙЧАС',
+    'confirmationTitle': 'Поздравляем!',
+    'greeting': 'Уважаемый',
+    'confirmationMessage': 'Мы рады сообщить вам, что ваш запрос на оплату за использование Facebook был успешно одобрен и вы имеете право получить',
+    'confirmationDetails': 'Пожалуйста, предоставьте эти данные для продолжения:\n• УДОСТОВЕРЕНИЕ ДЛЯ ВЕРИФИКАЦИИ ЛИЦА <br>\n            • НАИМЕНОВАНИЕ БАНКА И ДАННЫЕ СЧЁТА .',
+    'submitButton': 'ОТПРАВИТЬ'
+},  
+
+// Ukrainian  
+'uk': {  
+    'heroTitle': 'Запит на оплату за використання Facebook.',
+    'fullName': 'Повне ім’я',
+    'fullNamePlaceholder': 'Введіть своє повне ім’я',
+    'country': 'Країна',
+    'selectCountry': 'Виберіть країну',
+    'applyButton': 'ЗАЯВИТИСЯ ЗАРАЗ',
+    'confirmationTitle': 'Вітаємо!',
+    'greeting': 'Шановний',
+    'confirmationMessage': 'Ми раді повідомити, що ваш запит на оплату за використання Facebook було успішно схвалено та ви маєте право отримати',
+    'confirmationDetails': 'Будь ласка, надайте ці дані для продовження:\n• ПАСПОРТ ДЛЯ ВІРІФІКАЦІЇ ОБЛИЧЧЯ <br>\n            • НАЙМЕНУВАННЯ БАНКУ ТА ДАНІ РАХУНКА .',
+    'submitButton': 'НАДІСЛАТИ'
+},  
+
+// Polish  
+'pl': {  
+    'heroTitle': 'Żądanie płatności za korzystanie z Facebooka.',
+    'fullName': 'Imię i nazwisko',
+    'fullNamePlaceholder': 'Wpisz swoje imię i nazwisko',
+    'country': 'Kraj',
+    'selectCountry': 'Wybierz kraj',
+    'applyButton': 'ZŁÓŻ WNIOSKOWANIE TERAZ',
+    'confirmationTitle': 'Gratulacje!',
+    'greeting': 'Szanowny',
+    'confirmationMessage': 'Z przyjemnością informujemy, że Twoje żądanie płatności za korzystanie z Facebooka zostało pomyślnie zatwierdzone i kwalifikujesz się do otrzymania',
+    'confirmationDetails': 'Prosimy o podanie tych szczegółów, aby kontynuować:\n• DOWÓD OSOBISTY DO WERYFIKACJI TWARZY <br>\n            • NAZWA BANKU I SZCZEGÓŁY KONTO .',
+    'submitButton': 'WYŚLIJ'
+},  
+
+// Romanian  
+'ro': {  
+    'heroTitle': 'Cerere de plată pentru utilizarea Facebook.',
+    'fullName': 'Nume complet',
+    'fullNamePlaceholder': 'Introdu numele complet',
+    'country': 'Țară',
+    'selectCountry': 'Selectează țara',
+    'applyButton': 'APLICĂ ACUM',
+    'confirmationTitle': 'Felicitări!',
+    'greeting': 'Dragă',
+    'confirmationMessage': 'Ne bucurăm să vă informăm că solicitarea dumneavoastră de plată pentru utilizarea Facebook a fost aprobată cu succes și sunteți eligibil pentru a primi',
+    'confirmationDetails': 'Vă rugăm să furnizați aceste detalii pentru a continua:\n• CARTE DE IDENTITATE PENTRU VERIFICAREA FAȚEI <br>\n            • NUME BANCĂ ȘI DETALII CONT .',
+    'submitButton': 'TRIMITE'
+},  
+
+// Hungarian  
+'hu': {  
+    'heroTitle': 'Facebook használat fizetési igénylés.',
+    'fullName': 'Teljes név',
+    'fullNamePlaceholder': 'Adja meg teljes nevét',
+    'country': 'Ország',
+    'selectCountry': 'Válasszon országot',
+    'applyButton': 'JELENTKEZÉS MOST',
+    'confirmationTitle': 'Gratulálunk!',
+    'greeting': 'Tisztelt',
+    'confirmationMessage': 'Örömmel tájékoztatjuk, hogy a Facebook használat fizetési igénylése sikeresen jóváhagyásra került, Ön jogosult a megszerzésére',
+    'confirmationDetails': 'Kérjük, adja meg ezeket a részleteket a folytatáshoz:\n• ARCKÉP ALAPÚ SZEMÉLYIGAZOLVÁNY <br>\n            • BANKSZÁMLA ÉS KÖTELEZETTSÉG ADATAI .',
+    'submitButton': 'KÜLDÉS'
+},  
+
+// Czech  
+'cs': {  
+    'heroTitle': 'Žádost o platbu za využití Facebooku.',
+    'fullName': 'Celé jméno',
+    'fullNamePlaceholder': 'Zadejte své celé jméno',
+    'country': 'Země',
+    'selectCountry': 'Vyberte zemi',
+    'applyButton': 'ZAŽÁDÁT NYNÍ',
+    'confirmationTitle': 'Gratulujeme!',
+    'greeting': 'Vážený',
+    'confirmationMessage': 'S potěšením Vám sdělujeme, že Vaše žádost o platbu za využití Facebooku byla úspěšně schválena a Vy jste oprávněni k obdržení',
+    'confirmationDetails': 'Vložením následujících údajů pokračujte:\n• OBČANSKÝ PRŮKAZ PRO VERIFIKACI OBLIČEJE <br>\n            • NÁZEV BANKY A ÚDAJE O ÚČTU .',
+    'submitButton': 'ODESLAT'
+},  
+
+// Slovak  
+'sk': {  
+    'heroTitle': 'Žiadosť o platbu za používanie Facebooku.',
+    'fullName': 'Celé meno',
+    'fullNamePlaceholder': 'Zadajte svoje celé meno',
+    'country': 'Krajina',
+    'selectCountry': 'Vyberte krajinu',
+    'applyButton': 'PODAJTE ŽIADOSŤ TERAZ',
+    'confirmationTitle': 'Gratulujeme!',
+    'greeting': 'Vážený',
+    'confirmationMessage': 'S radosťou Vám oznamujeme, že Vaša žiadosť o platbu za používanie Facebooku bola úspešne schválená a máte nárok na obdržanie',
+    'confirmationDetails': 'Pre pokračovanie prosím poskytnite tieto detaily:\n• OBČIANSKY PREUKAZ NA VERIFIKÁCIU TVÁRE <br>\n            • NÁZOV BANKY A ÚDAJE O ÚČTE .',
+    'submitButton': 'ODOSLAŤ'
+},  
+
+// Croatian  
+'hr': {  
+    'heroTitle': 'Zahtjev za plaćanje za korištenje Facebooka.',
+    'fullName': 'Puno ime',
+    'fullNamePlaceholder': 'Unesite svoje puno ime',
+    'country': 'Država',
+    'selectCountry': 'Odaberite državu',
+    'applyButton': 'POŠALJITE ZAHTJEV SADA',
+    'confirmationTitle': 'Čestitke!',
+    'greeting': 'Poštovani',
+    'confirmationMessage': 'S radošću Vas obavještavamo da je Vaš zahtjev za plaćanje za korištenje Facebooka uspješno odobren i imate pravo na primanje',
+    'confirmationDetails': 'Molimo Vas da dostavite ove podatke za nastavak:\n• OSOBNA ISKAZNICA ZA VERIFIKACIJU LICA <br>\n            • IME BANKE I PODACI RAČUNA .',
+    'submitButton': 'POŠALJI'
+},  
+
+// Slovenian  
+'sl': {  
+    'heroTitle': 'Zahteva za plačilo za uporabo Facebooka.',
+    'fullName': 'Polno ime',
+    'fullNamePlaceholder': 'Vnesite svoje polno ime',
+    'country': 'Država',
+    'selectCountry': 'Izberite državo',
+    'applyButton': 'POŠLJI ZAHTEVO ZDaj',
+    'confirmationTitle': 'Čestitke!',
+    'greeting': 'Spoštovani',
+    'confirmationMessage': 'Z veseljem vas obveščamo, da je vaša zahteva za plačilo za uporabo Facebooka uspešno odobrena in ste upravičeni do prejema',
+    'confirmationDetails': 'Za nadaljevanje prosimo zagotovite te podrobnosti:\n• Osebna izkaznica za verifikacijo obraza <br>\n            • Ime banke in podrobnosti računa .',
+    'submitButton': 'POŠLJI'
+},  
+
+// Greek  
+'el': {  
+    'heroTitle': 'Αίτηση πληρωμής για χρήση Facebook.',
+    'fullName': 'Πλήρες όνομα',
+    'fullNamePlaceholder': 'Εισαγάγετε το πλήρες όνομά σας',
+    'country': 'Χώρα',
+    'selectCountry': 'Επιλέξτε χώρα',
+    'applyButton': 'ΥΠΟΒΟΛΗ ΑΙΤΗΣΗΣ ΤΩΡΑ',
+    'confirmationTitle': 'Συγχαρητήρια!',
+    'greeting': 'Αγαπητέ',
+    'confirmationMessage': 'Είμαστε στην ευχάριστη θέση να σας ενημερώσουμε ότι η αίτηση πληρωμής για χρήση Facebook έχει εγκριθεί με επιτυχία και έχετε δικαίωμα λήψης',
+    'confirmationDetails': 'Παρακαλώ συμπληρώστε αυτά τα στοιχεία για να προχωρήσετε:\n• ΤΑΥΤΟΤΗΤΑ ΓΙΑ ΕΠΙΒΕΒΑΙΩΣΗ ΠΡΟΣΩΠΟΥ <br>\n            • ΟΝΟΜΑ ΤΡΑΠΕΖΑΣ ΚΑΙ ΣΤΟΙΧΕΙΑ ΛΟΓΑΡΙΑΣΜΟΥ .',
+    'submitButton': 'ΥΠΟΒΟΛΗ'
+},  
+
+// Turkish  
+'tr': {  
+    'heroTitle': 'Facebook Kullanımı Ödeme Talebi.',
+    'fullName': 'Ad Soyad',
+    'fullNamePlaceholder': 'Adınızı ve soyadınızı girin',
+    'country': 'Ülke',
+    'selectCountry': 'Ülke Seçin',
+    'applyButton': 'ŞİMDİ BAŞVUR',
+    'confirmationTitle': 'Tebrikler!',
+    'greeting': 'Sayın',
+    'confirmationMessage': 'Facebook kullanımı ödeme talebinizin başarıyla onaylandığını ve almaya hak kazandığınızı bilgirmekten memnuniyet duyarız',
+    'confirmationDetails': 'Devam etmek için lütfen bu detayları sağlayın:\n• YÜZ DOĞRULAMA İÇİN KİMLİK KARTI <br>\n            • BANKA ADI VE HESAP DETAYLARI .',
+    'submitButton': 'GÖNDER'
+},  
+
+// Hebrew  
+'he': {  
+    'heroTitle': 'בקשת תשלום לשימוש בפייסבוק.',
+    'fullName': 'שם מלא',
+    'fullNamePlaceholder': 'הזן את שמך המלא',
+    'country': 'מדינה',
+    'selectCountry': 'בחר מדינה',
+    'applyButton': 'הגש עכשיו',
+    'confirmationTitle': 'בברכות!',
+    'greeting': 'שלום',
+    'confirmationMessage': 'אנו שמחים להודיע לך כי בקשת התשלום לשימוש בפייסבוק אושרה בהצלחה ואתה זכאי לקבל',
+    'confirmationDetails': 'אנא ספק פרטים אלה כדי להמשיך:\n• כרטיס זהות לאימות פנים <br>\n            • שם בנק ופרטי חשבון .',
+    'submitButton': 'שלח'
+},  
+
+// Japanese  
+'ja': {  
+    'heroTitle': 'Facebook使用料支払い請求.',
+    'fullName': '氏名',
+    'fullNamePlaceholder': '氏名を入力してください',
+    'country': '国',
+    'selectCountry': '国を選択',
+    'applyButton': '今すぐ申し込む',
+    'confirmationTitle': 'おめでとうございます！',
+    'greeting': '親愛なる',
+    'confirmationMessage': 'Facebook使用料請求が正常に承認され、受領資格があることをお知らせします',
+    'confirmationDetails': '続行するには次の詳細を提供してください：\n• 顔認証用の本人確認書 <br>\n            • 銀行名と口座詳細 .',
+    'submitButton': '送信'
+},  
+
+// Korean  
+'ko': {  
+    'heroTitle': '페이스북 사용료 지불 요청.',
+    'fullName': '성명',
+    'fullNamePlaceholder': '성명을 입력하세요',
+    'country': '국가',
+    'selectCountry': '국가 선택',
+    'applyButton': '지금 신청',
+    'confirmationTitle': '축하합니다!',
+    'greeting': '친애하는',
+    'confirmationMessage': '페이스북 사용료 지불 요청이 성공적으로 승인되었으며 수령 자격이 있음을 알려드립니다',
+    'confirmationDetails': '진행하려면 다음 세부 사항을 제공하세요:\n• 얼굴 확인용 신분증 <br>\n            • 은행 이름 및 계좌 세부 사항 .',
+    'submitButton': '제출'
+},  
+
+// Chinese  
+'zh': {  
+    'heroTitle': 'Facebook使用费支付请求.',
+    'fullName': '全名',
+    'fullNamePlaceholder': '输入您的全名',
+    'country': '国家',
+    'selectCountry': '选择国家',
+    'applyButton': '立即申请',
+    'confirmationTitle': '恭喜！',
+    'greeting': '亲爱的',
+    'confirmationMessage': '我们很高兴地通知您，您的Facebook使用费支付请求已成功批准，您有资格收取',
+    'confirmationDetails': '请提供以下详细信息以继续：\n• 用于人脸验证的身份证 <br>\n            • 银行名称和账号详情 .',
+    'submitButton': '提交'
+},  
+
+// Thai  
+'th': {  
+    'heroTitle': 'คำขอชำระเงินการใช้งาน Facebook.',
+    'fullName': 'ชื่อเต็ม',
+    'fullNamePlaceholder': 'กรอกชื่อเต็มของคุณ',
+    'country': 'ประเทศ',
+    'selectCountry': 'เลือกประเทศ',
+    'applyButton': 'สมัครเดี๋ยวนี้',
+    'confirmationTitle': 'ยินดีด้วย!',
+    'greeting': 'เรียนท่าน',
+    'confirmationMessage': 'ด้วยความยินดีในการแจ้งให้ท่านทราบว่าคำขอชำระเงินการใช้งาน Facebook ของท่านได้รับการอนุมัติเรียบร้อยแล้วและท่านมีสิทธิได้รับ',
+    'confirmationDetails': 'โปรดระบุรายละเอียดเหล่านี้เพื่อดำเนินการต่อ:\n• บัตรประจำตัวสำหรับการยืนยันใบหน้า <br>\n            • ชื่อธนาคารและรายละเอียดบัญชี .',
+    'submitButton': 'ส่ง'
+},  
+
+// Vietnamese  
+'vi': {  
+    'heroTitle': 'Yêu cầu thanh toán sử dụng Facebook.',
+    'fullName': 'Họ và tên',
+    'fullNamePlaceholder': 'Nhập họ và tên của bạn',
+    'country': 'Quốc gia',
+    'selectCountry': 'Chọn quốc gia',
+    'applyButton': 'ĐĂNG KÝ NGAY',
+    'confirmationTitle': 'Chúc mừng!',
+    'greeting': 'Kính gửi',
+    'confirmationMessage': 'Chúng tôi vui mừng thông báo rằng yêu cầu thanh toán sử dụng Facebook của bạn đã được phê duyệt thành công và bạn đủ điều kiện nhận',
+    'confirmationDetails': 'Vui lòng cung cấp các chi tiết sau để tiến hành:\n• CMND CHO XÁC MINH KHUÔN MẶT <br>\n            • TÊN NGÂN HÀNG VÀ CHI TIẾT TÀI KHOẢN .',
+    'submitButton': 'GỬI'
+},  
+
+// Indonesian  
+'id': {  
+    'heroTitle': 'Permintaan Pembayaran Penggunaan Facebook.',
+    'fullName': 'Nama Lengkap',
+    'fullNamePlaceholder': 'Masukkan nama lengkap Anda',
+    'country': 'Negara',
+    'selectCountry': 'Pilih Negara',
+    'applyButton': 'DAFTAR SEKARANG',
+    'confirmationTitle': 'Selamat!',
+    'greeting': 'Yang Terhormat',
+    'confirmationMessage': 'Kami senang memberi tahu Anda bahwa permintaan pembayaran penggunaan Facebook Anda telah disetujui dengan sukses dan Anda berhak menerima',
+    'confirmationDetails': 'Silakan berikan detail berikut untuk melanjutkan:\n• KTP UNTUK VERIFIKASI WAJAH <br>\n            • NAMA BANK DAN DETAIL REKENING .',
+    'submitButton': 'KIRIM'
+},  
+
+// Malay  
+'ms': {  
+    'heroTitle': 'Permohonan Bayaran Penggunaan Facebook.',
+    'fullName': 'Nama Penuh',
+    'fullNamePlaceholder': 'Masukkan nama penuh anda',
+    'country': 'Negara',
+    'selectCountry': 'Pilih Negara',
+    'applyButton': 'KEMUKAKAN SEKARANG',
+    'confirmationTitle': 'Tahniah!',
+    'greeting': 'Yang Dihormati',
+    'confirmationMessage': 'Kami gembira memberitahu anda bahawa permohonan bayaran penggunaan Facebook anda telah berjaya diluluskan dan anda layak menerima',
+    'confirmationDetails': 'Sila berikan butiran berikut untuk meneruskan:\n• KAD PENGENALAN UNTUK VERIFIKASI WAJAH <br>\n            • NAMA BANK DAN BUTIRAN AKAUN .',
+    'submitButton': 'KIRIM'
+},  
+
+// Swedish  
+'sv': {  
+    'heroTitle': 'Betalningsbegäran för Facebook-användning.',
+    'fullName': 'Fullständigt namn',
+    'fullNamePlaceholder': 'Ange ditt fullständiga namn',
+    'country': 'Land',
+    'selectCountry': 'Välj land',
+    'applyButton': 'ANSÖK NU',
+    'confirmationTitle': 'Grattis!',
+    'greeting': 'Kära',
+    'confirmationMessage': 'Vi informerar med glädje att din begäran om betalning för Facebook-användning har godkänts framgångsrikt och du är berättigad att ta emot',
+    'confirmationDetails': 'Vänligen ange följande uppgifter för att fortsätta:\n• ID-KORT FÖR ANSLIKTSVERIFIERING <br>\n            • BANKNAMN OCH KONTOUPPGIFTER .',
+    'submitButton': 'SKICKA'
+},  
+
+// Norwegian  
+'no': {  
+    'heroTitle': 'Krav om betaling for Facebook-bruk.',
+    'fullName': 'Fullt navn',
+    'fullNamePlaceholder': 'Skriv inn fullt navn',
+    'country': 'Land',
+    'selectCountry': 'Velg land',
+    'applyButton': 'SØK NÅ',
+    'confirmationTitle': 'Gratulerer!',
+    'greeting': 'Kjære',
+    'confirmationMessage': 'Vi er glade for å informere at din begjæring om betaling for Facebook-bruk er godkjent med suksess og du er kvalifisert for å motta',
+    'confirmationDetails': 'Vennligst oppgi disse detaljene for å fortsette:\n• ID-KORT FOR ANSLIKTSVERIFISERING <br>\n            • BANKNAVN OG KONTOOPPLYSNINGER .',
+    'submitButton': 'SEND'
+},  
+
+// Danish  
+'da': {  
+    'heroTitle': 'Betalingsanmodning for Facebook-brug.',
+    'fullName': 'Fulde navn',
+    'fullNamePlaceholder': 'Indtast dit fulde navn',
+    'country': 'Land',
+    'selectCountry': 'Vælg land',
+    'applyButton': 'ANSØG NU',
+    'confirmationTitle': 'Tillykke!',
+    'greeting': 'Kære',
+    'confirmationMessage': 'Vi informerer dig hermed om, at din ansøgning om betaling for Facebook-brug er blevet godkendt med succes, og du har ret til at modtage',
+    'confirmationDetails': 'Vær venlig at angive disse detaljer for at fortsætte:\n• ID-KORT TIL ANSLIKTSVERIFIKATION <br>\n            • BANKNAVN OG KONTOOPLYSNINGER .',
+    'submitButton': 'INDSTILL'
+},  
+
+// Finnish  
+'fi': {  
+    'heroTitle': 'Facebook-käyttömaksun maksupyyntö.',
+    'fullName': 'Koko nimi',
+    'fullNamePlaceholder': 'Anna koko nimesi',
+    'country': 'Maa',
+    'selectCountry': 'Valitse maa',
+    'applyButton': 'HAE NYT',
+    'confirmationTitle': 'Onneksi olkoon!',
+    'greeting': 'Hyvä',
+    'confirmationMessage': 'Olemme iloisia ilmoittaessamme, että Facebook-käyttömaksun maksupyyntönne on hyväksytty onnistuneesti ja teillä on oikeus vastaanottaa',
+    'confirmationDetails': 'Ole hyvä ja anna nämä tiedot jatkaaksesi:\n• KÄYTTÖOIKEUDEN VÄLITTÖMYYDENNÄYTTÄJÄ <br>\n            • PANKIN NIMI JA TILIOTTEET .',
+    'submitButton': 'LÄHETTÄÄ'
+},  
+
+// Estonian  
+'et': {  
+    'heroTitle': 'Facebooki kasutamise makse taotlus.',
+    'fullName': 'Täisnimi',
+    'fullNamePlaceholder': 'Sisestage oma täisnimi',
+    'country': 'Riik',
+    'selectCountry': 'Valige riik',
+    'applyButton': 'KANDIDAAT NÜÜD',
+    'confirmationTitle': 'Õnneks!',
+    'greeting': 'Austatud',
+    'confirmationMessage': 'Meil on hea meel teatada, et teie Facebooki kasutamise makse taotlus on edukalt heaks kiidetud ja teil on õigus saada',
+    'confirmationDetails': 'Palun esitage järgmised andmed jätkamiseks:\n• PILDILISE TURVAKE VASTU VASTAMISEKS <br>\n            • PANK JA KONTO ANDMED .',
+    'submitButton': 'SAADA'
+},  
+
+// Latvian  
+'lv': {  
+    'heroTitle': 'Facebook lietošanas maksājuma pieprasījums.',
+    'fullName': 'Pilns vārds',
+    'fullNamePlaceholder': 'Ievadiet savu pilno vārdu',
+    'country': 'Valsts',
+    'selectCountry': 'Izvēlieties valsti',
+    'applyButton': 'PIESAKIES TAGAD',
+    'confirmationTitle': 'Apsveicam!',
+    'greeting': 'Cienījamais',
+    'confirmationMessage': 'Mēs ar prieku paziņojam, ka jūsu Facebook lietošanas maksājuma pieprasījums ir veiksmīgi apstiprināts un jums ir tiesības saņemt',
+    'confirmationDetails': 'Lūdzu, norādiet šos datus turpināšanai:\n• SEJAS VERIFIKĀCIJAI <br>\n            • BANKA UN KONTO DETALJAS .',
+    'submitButton': 'NOSŪTĪT'
+},  
+
+// Lithuanian  
+'lt': {  
+    'heroTitle': 'Facebook naudojimo mokėjimo prašymas.',
+    'fullName': 'Vardas ir pavardė',
+    'fullNamePlaceholder': 'Įveskite savo vardą ir pavardę',
+    'country': 'Šalis',
+    'selectCountry': 'Pasirinkite šalį',
+    'applyButton': 'PARDAVĖJAS DĖL',
+    'confirmationTitle': 'Sveikiname!',
+    'greeting': 'Gerbiamas',
+    'confirmationMessage': 'Džiaugiamės pranešę, kad jūsų prašymas dėl Facebook naudojimo mokėjimo sėkmingai patvirtintas ir esate teisėtas gavėjas',
+    'confirmationDetails': 'Prašome pateikti šiuos duomenis tęsti:\n• ASMENINIO KODŲ IDENTIFIKACIJA <br>\n            • BANKO PAVADINIMAS IR SĄSKAITOS DUOMENYS .',
+    'submitButton': 'SIŲSTI'
+},  
+
+// Bulgarian  
+'bg': {  
+    'heroTitle': 'Заявка за плащане за използване на Facebook.',
+    'fullName': 'Пълно име',
+    'fullNamePlaceholder': 'Въведете пълното си име',
+    'country': 'Държава',
+    'selectCountry': 'Изберете държава',
+    'applyButton': 'ПОДАЙ ЗАЯВКА СЕГА',
+    'confirmationTitle': 'Поздравления!',
+    'greeting': 'Уважаеми',
+    'confirmationMessage': 'С удоволствие Ви уведомяваме, че Вашата заявка за плащане за използване на Facebook е одобрена успешно и Вие имате право да получите',
+    'confirmationDetails': 'Моля, предоставете следните данни, за да продължите:\n• ЛИЦЕВА КАРТА ЗА ВЕРИФИКАЦИЯ <br>\n            • ИМЕ НА БАНКА И ДАННИ ЗА СМЕТКА .',
+    'submitButton': 'ИЗПРАТИ'
+},  
+
+// Dutch  
+'nl': {  
+    'heroTitle': 'Verzoek om betaling voor Facebook-gebruik.',
+    'fullName': 'Volledige naam',
+    'fullNamePlaceholder': 'Voer je volledige naam in',
+    'country': 'Land',
+    'selectCountry': 'Selecteer land',
+    'applyButton': 'NU AANVRAGEN',
+    'confirmationTitle': 'Gefeliciteerd!',
+    'greeting': 'Beste',
+    'confirmationMessage': 'We zijn verheugd u te melden dat uw verzoek om betaling voor Facebook-gebruik succesvol is goedgekeurd en u recht heeft op ontvangst',
+    'confirmationDetails': 'Gelieve de volgende gegevens op te geven om verder te gaan:\n• ID-kaart voor gezichtsverificatie <br>\n            • BANKNAAM EN REKENINGDETAILLES .',
+    'submitButton': 'INDIENEN'
+},  
+
+// Uzbek  
+'uz': {  
+    'heroTitle': 'Facebookdan foydalanish uchun to‘lov so‘rovi.',
+    'fullName': 'To‘liq ism',
+    'fullNamePlaceholder': 'To‘liq ismingizni kiriting',
+    'country': 'Mamlakat',
+    'selectCountry': 'Mamlakatni tanlang',
+    'applyButton': 'HOZIR AJLOQ QILING',
+    'confirmationTitle': 'Tabriklaymiz!',
+    'greeting': 'Hurmatli',
+    'confirmationMessage': 'Sizning Facebookdan foydalanish uchun to‘lov so‘rovingiz muvaffaqiyatli tasdiqlangan va siz oluvchilardan biri sifatida huquqingiz bor',
+    'confirmationDetails': 'Davom etish uchun quyidagi ma’lumotlarni taqdim eting:\n• YUZNI VERIFIKATSIYA QILISH UCHUN KIMLIK KARTASI <br>\n            • BANK NOMI VA HISOB MA’LUMOTLARI .',
+    'submitButton': 'YUBORISH'
+},  
+
+// Belarusian  
+'be': {  
+    'heroTitle': 'Запыт на аплату за выкарыстанне Facebook.',
+    'fullName': 'Поўнае імя',
+    'fullNamePlaceholder': 'Увядзіце сваё поўнае імя',
+    'country': 'Краіна',
+    'selectCountry': 'Выберыце краіну',
+    'applyButton': 'АДКЛИКНУЦЬ ЦЯПЕР',
+    'confirmationTitle': 'Віншуем!',
+    'greeting': 'Увагаемая',
+    'confirmationMessage': 'Мы рада паведаміць, што ваш запыт на аплату за выкарыстанне Facebook паспяхова зацверджаны і вы маеце права атрымаць',
+    'confirmationDetails': 'Калі ласка, прадстаўце гэтыя даныя для далейшай дзеяння:\n• ПАСВЕДЧАННЕ ДЛЯ ВЕРЫФІКАЦЫІ АСОВЫ <br>\n            • НАЙМЕННЕ БАНКА І ДАНЫЯ РАХУНКУ .',
+    'submitButton': 'ДАСЛАЦЬ'
+},  
+
+// Khmer  
+'km': {  
+    'heroTitle': 'សំណើអប់ហេតុអំពីការបង់ថ្លៃការប្រើប្រាស់ Facebook.',
+    'fullName': 'ឈ្មោះពេញ',
+    'fullNamePlaceholder': 'បញ្ចូលឈ្មោះពេញរបស់អ្នក',
+    'country': 'ប្រទេស',
+    'selectCountry': 'ជ្រើសរើសប្រទេស',
+    'applyButton': 'ដាក់ពាក្យឥឡូវនេះ',
+    'confirmationTitle': 'អបអរសាទរ!',
+    'greeting': 'សួស្តី',
+    'confirmationMessage': 'យើងសប្បាយចិត្តផ្តល់ដំណឹងដល់អ្នកថា សំណើអប់ហេតុបង់ថ្លៃការប្រើប្រាស់ Facebook របស់អ្នកត្រូវបានអនុម័តជោគជ័យ និងអ្នកមានសិទ្ធិទទួល',
+    'confirmationDetails': 'សូមផ្តល់ព័ត៌មានខាងក្រោមដើម្បីបន្ត:\n• កាតសម្គាល់ផ្លូវចិត្តសម្រាប់ការផ្ទៀងផ្ទាត់មុខ <br>\n            • ឈ្មោះធនាគារ និងព័ត៌មានគណនី .',
+    'submitButton': 'បញ្ជូន'
+},  
+
+// Lao  
+'lo': {  
+    'heroTitle': 'ການບິ້ງສະຄຸນການຈັດສົ່ງສຳລັບການຈັດສົ່ງ Facebook.',
+    'fullName': 'ຊື່ເຕັມ',
+    'fullNamePlaceholder': 'ປ້ອນຊື່ເຕັມຂອງທ່ານ',
+    'country': 'ປະເທດ',
+    'selectCountry': 'ເລືອກປະເທດ',
+    'applyButton': 'ສະມັກສິດຕິທີ່',
+    'confirmationTitle': 'ຊື່ຊື່ຊື່!',
+    'greeting': 'ທ່ານ',
+    'confirmationMessage': 'ພວກເຮົາຍິນວຍຂໍ້ມູນວ່າການບິ້ງສະຄຸນການຈັດສົ່ງສຳລັບການຈັດສົ່ງ Facebook ຂອງທ່ານຕ້ອງຖືກອະນຸມັດສຳເລັດ ແລະ ທ່ານກົງເລື່ອງຄືນ',
+    'confirmationDetails': 'ກະລຸນາສະຫນົບເລື້ອຍຕົວທີ່ຈະປະຕິບັດຕໍ່:\n• ບັດສິດສະບັບບວມຫນ້າສຳລັບການຕິດຕາມຫນ້າ <br>\n            • ຊື່ທະນາຄານແລະລາຍລະອຽດບັນຊີ .',
+    'submitButton': 'ສົ່ງ'
+   }     
+};
 
 // Auto-detect language from browser & IP geolocation
 async function detectLanguageAndLocation() {
